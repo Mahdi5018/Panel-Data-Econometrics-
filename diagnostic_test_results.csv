@@ -1,0 +1,13 @@
+model,test,p_value
+Inflation / Log CPI,F-test FE vs Pooled OLS,4.7085794882497424e-85
+Inflation / Log CPI,Breusch-Pagan LM test,0
+Inflation / Log CPI,Hausman test,0.6296390723914641
+Inflation / Log CPI,Serial correlation test,4.81565706407442e-32
+Inflation / Log CPI,Heteroskedasticity test,0.06598749670247801
+Inflation / Log CPI,Pesaran CD test,2.9930091251694583e-69
+Industrial Production / Log IPI,F-test FE vs Pooled OLS,2.300916718482676e-304
+Industrial Production / Log IPI,Breusch-Pagan LM test,0
+Industrial Production / Log IPI,Hausman test,0.9603173861358338
+Industrial Production / Log IPI,Serial correlation test,4.540670334790153e-18
+Industrial Production / Log IPI,Heteroskedasticity test,0.02316422546154923
+Industrial Production / Log IPI,Pesaran CD test,0.20361407588736896
